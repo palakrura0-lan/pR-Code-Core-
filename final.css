@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#0F172A;color:#E2E8F0}
+.light body{background:#f1f5f9;color:#020617}
+header{background:#020617;color:#E2E8F0;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+.light header{background:#e2e8f0;color:#020617}
+.logo{display:flex;align-items:center;gap:10px;font-weight:bold}
+.sidebar{width:220px;background:#020617;padding:15px}
+.light .sidebar{background:#e2e8f0}
+.filter-btn{width:100%;padding:10px;margin:6px 0;background:#1E293B;border:none;color:#E2E8F0;cursor:pointer;border-radius:6px}
+.filter-btn:hover{background:#334155}
+.main{display:flex;height:calc(100vh - 50px)}
+.content{flex:1;display:flex}
+.problem-list{width:35%;border-right:1px solid #1E293B;overflow-y:auto;padding:10px}
+.editor-section{flex:1;display:flex;flex-direction:column}
+.problem-card{background:#1E293B;padding:10px;margin-bottom:10px;border-radius:8px;cursor:pointer;display:flex;justify-content:space-between}
+.light .problem-card{background:#cbd5f5}
+.problem-card:hover{background:#334155}
+.level{padding:3px 8px;border-radius:10px;font-size:11px}
+.easy{background:#14532d;color:#4ade80}
+.medium{background:#78350f;color:#facc15}
+.hard{background:#7f1d1d;color:#f87171}
+textarea{flex:1;padding:10px;border:none;border-top:1px solid #1E293B;background:#020617;color:#E2E8F0;font-family:monospace}
+.light textarea{background:#fff;color:#000}
+.run-btn,.submit-btn{padding:10px;border:none;cursor:pointer}
+.run-btn{background:#334155;color:#fff}
+.submit-btn{background:#22C55E;color:#000}
+.output{height:120px;border-top:1px solid #1E293B;padding:10px;background:#020617}
+.light .output{background:#e2e8f0;color:#000}
+.hidden{display:none}
+.auth-box{max-width:320px;margin:80px auto;background:#1E293B;padding:20px;border-radius:10px}
+input{width:100%;padding:10px;margin:10px 0;border:none;border-radius:6px;background:#020617;color:#fff}
+.stats{padding:10px;background:#1E293B;border-bottom:1px solid #334155}
+.progress{height:10px;background:#334155;border-radius:5px;overflow:hidden}
+.bar{height:100%;background:#22C55E;width:0%}
+.link{color:#22C55E;cursor:pointer;font-size:13px}
+.profile-img{width:30px;height:30px;border-radius:50%;cursor:pointer}
+.search-bar{width:100%;padding:8px;border-radius:6px;border:none;margin-bottom:10px;background:#1E293B;color:#E2E8F0}
+.light .search-bar{background:#e2e8f0;color:#020617}
